@@ -1,0 +1,249 @@
+/* Container and Grid Setup */
+.menu-page {
+  padding: 30px 20px;
+  background-color: #fcfcfc;
+  min-height: 100vh;
+}
+
+
+/* Container for the Title and Subtitle */
+.menu-header-section {
+  text-align: center;
+  padding: 40px 20px 20px 20px; /* Top, Right, Bottom, Left */
+  background-color: #fcfcfc; /* Matches your page background */
+}
+
+/* Main Pizza Title */
+.menu-title {
+  font-size: 2.5rem; /* Large and bold */
+  font-weight: 800;
+  color: #333;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+/* Subtitle below the Title */
+.menu-subtitle {
+  font-size: 1.1rem;
+  color: #666; /* Softer grey color */
+  margin: 10px 0 0 0; /* Space only at the top */
+  font-weight: 400;
+  max-width: 600px; /* Prevents text from stretching too wide */
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}
+
+/* Add a small decorative line below the subtitle (Optional) */
+.menu-header-section::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #b71c1c; /* Domino's Red */
+  margin: 20px auto 0 auto;
+  border-radius: 2px;
+}
+.pizza-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Columns */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Styling */
+.pizza-item-card {
+  background-color: #b71c1c; /* Domino's Red */
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  /* DECREASED HEIGHT */
+  height: 300px; 
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.pizza-item-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image Section */
+.pizza-img-box {
+  width: 100%;
+  height: 180px; /* Fixed height for image */
+  overflow: hidden;
+}
+
+.pizza-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text and Details Section */
+.pizza-text-box {
+  flex: 1;
+  padding: 12px 15px;
+  display: flex;
+  flex-direction: column;
+  /* REMOVED SPACES: Elements now start from the top */
+  justify-content: flex-start; 
+  align-items: center;
+  color: white;
+}
+
+.pizza-title-text {
+  margin: 0 0 5px 0; /* Minimal bottom margin */
+  font-size: 1.15rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.pizza-price-text {
+  margin: 0 0 12px 0; /* Tight gap above buttons */
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Button Row */
+.pizza-btns-row {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  margin-top: 1; /* Pushes buttons to the bottom of the red area */
+}
+
+.btn-desc, .btn-add-cart {
+  flex: 1;
+  padding: 8px 0;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.8rem;
+  transition: background 0.2s;
+}
+
+.btn-desc {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid white;
+}
+
+.btn-desc:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.btn-add-cart {
+  background: white;
+  color: #b71c1c;
+}
+
+.btn-add-cart:hover {
+  background: #f0f0f0;
+}
+
+/* Modal / Pop-up Styling */
+.pizza-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.pizza-modal-body {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.btn-close-modal {
+  margin-top: 10px;
+  padding: 8px 25px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .pizza-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .pizza-grid { grid-template-columns: 1fr; }
+  .pizza-item-card { height: 320px; }
+}
+
+
+
+
+/* .slider-container {
+  width: 100%;
+  height: 250px;
+  position: relative;
+  margin-bottom: 40px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+} */
+
+
+.slider-container {
+  width: 100%;
+  height: 300px;
+  position: relative;
+  margin-bottom: 50px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.slider-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 35px;
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 1px;
+}
